@@ -4,6 +4,7 @@
 #include <atomic>
 #include <chrono>
 #include <memory>
+#include <thread>
 #include <zmq.hpp>
 #include "json_helper/json_helper.hpp"
 #include "o80/time.hpp"
